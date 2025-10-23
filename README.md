@@ -1,1 +1,3 @@
 # Warehouse Design Services
+
+Facility planning contract for warehouse consultants and operators. Register facilities with total area specifications, then create multiple layout designs with storage zone configurations, loading dock counts, and efficiency scoring. Equipment selection tracks choices across different categories with quantity, cost, and technical specifications. Flow analysis captures throughput metrics, identifies bottleneck locations, and documents optimization strategies. Status progression moves facilities through planning, design, implementation, and operational phases with principal-based access control ensuring only facility owners can modify configurations and approve changes.
